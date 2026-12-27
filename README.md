@@ -4,8 +4,6 @@
 
 J'ai construit une chaîne d'analyse complète sur un portefeuille de 5 000 crédits simulés : un modèle de probabilité de défaut, une segmentation par niveau de risque et le calcul de la perte attendue.
 
-> ⚠️ **Toutes les données sont synthétiques**, générées par le script Python. Elles ne représentent ni une banque, ni de vrais emprunteurs. Ce modèle ne doit jamais servir à accorder ou refuser un vrai crédit.
-
 ## Méthode
 
 1. **Données** : 5 000 dossiers simulés (revenu, montant du prêt, ratio dette / revenu, utilisation du crédit, incidents, ancienneté, objet du prêt). La cible est un défaut sur 12 mois.
